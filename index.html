@@ -3,88 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Razvoj produktov in storitev</title>
-
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            background-color: #f1f1f5;
-            font-family: Arial, Helvetica, sans-serif;
-            color: #333;
-        }
-
-        .stran {
-            width: 650px;
-            max-width: 90%;
-            margin: 25px auto;
-            padding: 0 0 15px 0;
-            background-color: white;
-            border-radius: 4px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-        }
-
-        h1 {
-            margin: 0;
-            padding-top: 5px;
-            text-align: center;
-            color: #006dcc;
-            font-size: 25px;
-        }
-
-        .vsebina {
-            padding: 0 30px;
-        }
-
-        p {
-            font-size: 14px;
-            line-height: 1.6;
-            text-align: center;
-            margin: 18px 0;
-        }
-
-        .slika {
-            display: block;
-            width: 150px;
-            max-width: 570px;
-            height: auto;
-            margin: 20px auto 0;
-            border-radius: 4px;
-        }
-
-        .poudarek {
-            font-weight: bold;
-        }
-    </style>
+    <title>Katalog Projektov</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+    <header>
+        <nav class="navigacija">
+            <a class="logo" href="#domov">&lt;/&gt; Katalog <span>Projektov</span></a>
+            <div class="povezave">
+                <a href="#domov">Domov</a>
+                <a href="#projekt">O projektu</a>
+                <a href="#persona">Naša persona</a>
+            </div>
+        </nav>
+    </header>
 
-    <div class="stran">
+    <main>
+        <section class="uvod" id="domov">
+            <div class="uvod-vsebina">
+                <p class="oznaka">SKUPINSKI PROJEKT · RPS</p>
+                <h1>Katalog <span>Projektov</span></h1>
+                <p class="podnaslov">Naj tvoje delo ne ostane skrito v mapi.</p>
+                <p class="uvod-opis">Prostor, kjer lahko dijaki predstavijo svoje projekte, delijo ideje in se učijo drug od drugega.</p>
+                <a class="gumb" href="#projekt">Spoznaj naš projekt ↓</a>
+            </div>
+            <div class="predogled">
+                <div class="predogled-vrh"><span></span><span></span><span></span></div>
+                <div class="predogled-ikona">&lt;/&gt;</div>
+                <h2>Tvoje ideje.</h2>
+                <h2 class="vijolicno">Tvoji projekti.</h2>
+                <p>Ustvari · Predstavi · Poveži se</p>
+            </div>
+        </section>
 
-        <h1>Razvoj produktov in storitev</h1>
+        <section class="projekt" id="projekt">
+            <p class="oznaka">01 / O PROJEKTU</p>
+            <h2>Zakaj Katalog Projektov?</h2>
+            <p class="opis-projekta">Dijaki pri pouku izdelujejo zanimive spletne strani, aplikacije in druge izdelke. Po ocenjevanju pa njihovi projekti pogosto ostanejo shranjeni v mapah ali na USB-ključkih. Katalog Projektov je zamisel za spletno platformo, kjer bi jih lahko dijaki objavili, pokazali drugim ter zanje prejeli koristne povratne informacije.</p>
 
-        <div class="vsebina">
+            <div class="lastnosti">
+                <article class="lastnost">
+                    <div class="simbol">↗</div>
+                    <h3>Predstavi svoje delo</h3>
+                    <p>Na enem mestu predstaviš projekt, njegov opis in povezavo do kode.</p>
+                </article>
+                <article class="lastnost">
+                    <div class="simbol">✦</div>
+                    <h3>Pridobi mnenja</h3>
+                    <p>Sošolci in profesorji ti lahko pomagajo z idejami za izboljšave.</p>
+                </article>
+                <article class="lastnost">
+                    <div class="simbol">⌘</div>
+                    <h3>Poveži se</h3>
+                    <p>Odkrij projekte drugih dijakov in poišči navdih za nove izzive.</p>
+                </article>
+            </div>
+        </section>
 
-            <p>
-                Dobrodošli na moji prvi spletni strani! Pri tem predmetu se učimo,
-                kako ideje razviti pravi III produkt.
-                Spoznavamo sodobna orodja, kot je GitHub, ki nam omogočajo
-                varno shranjevanje kode in sodelovanje pri razvoju.
-            </p>
+        <section class="persona" id="persona">
+            <div class="persona-naslov">
+                <p class="oznaka">02 / DESIGN THINKING</p>
+                <h2>Spoznaj našo persono</h2>
+                <p>Za koga razvijamo našo rešitev?</p>
+            </div>
+            <div class="persona-kartica">
+                <img src="images/marko-persona.jpg" alt="Ilustrativna podoba dijaka Marka, ki se zanima za programiranje">
+                <div class="persona-podatki">
+                    <p class="oznaka">TIPIČNI UPORABNIK</p>
+                    <h3>Marko Novak</h3>
+                    <p class="starost">18 let · Dijak ustvarjalec</p>
+                    <p>Marko obiskuje 3. letnik programa tehnik računalništva na SERŠ Maribor. Rad programira in pri pouku ustvarja svoje spletne projekte.</p>
+                    <h4>Njegove potrebe</h4>
+                    <ul>
+                        <li>Želi svoje projekte pokazati širši skupnosti.</li>
+                        <li>Želi prejemati mnenja in predloge za izboljšave.</li>
+                        <li>Išče navdih v projektih drugih dijakov.</li>
+                        <li>Rad bi spoznal dijake s podobnimi interesi.</li>
+                    </ul>
+                    <blockquote>»Škoda je, da moji projekti po ocenjevanju obležijo v mapi, ko pa bi jih lahko ponosno pokazal drugim.«</blockquote>
+                </div>
+            </div>
+        </section>
+    </main>
 
-            <p>
-                Začetek je vedno najtežji, a vsaka vrstica kode nas pripelje bližje cilju.
-            </p>
-
-            <img src="slike/slika.jpg" class="slika" alt="">
-
-        </div>
-
-    </div>
-
+    <footer>
+        <p><strong>Katalog Projektov</strong> · Skupinski projekt pri predmetu RPS</p>
+        <p>Anej Kohne · Hristijan Garevski · Niko Podlesnik | 2.d | 2026/27</p>
+    </footer>
 </body>
 </html>
